@@ -4,10 +4,12 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:MauiApp1"
-    Title="MauiApp1">
+    Title="MauiApp1"
+    BackgroundColor="#512BD4"
+    TitleColor="White">
 
     <ShellContent
-        Title="Home"
+        Title="MainView"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 
