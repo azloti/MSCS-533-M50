@@ -4,6 +4,18 @@
              xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
              x:Class="MauiApp1.MainPage">
 
-    <maps:Map x:Name="MyMap" IsShowingUser="True" />
+    <Grid>
+        <maps:Map x:Name="MyMap" IsShowingUser="True" />
+
+        <Button
+            x:Name="ClearButton"
+            Text="Clear Database"
+            BackgroundColor="Red"
+            TextColor="White"
+            HorizontalOptions="End"
+            VerticalOptions="Start"
+            Margin="10"
+            Clicked="OnClearDatabaseClicked" />
+    </Grid>
 
 </ContentPage>
